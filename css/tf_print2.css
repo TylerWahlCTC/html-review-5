@@ -19,10 +19,9 @@
 
 /* Hidden Objects */
 
-nav, nav.horizontal, nav.vertical, body > header > h1, section#left, footer {
+nav, body > header > h1, section#left, footer {
    display: none;
 }
-
 
 /* Page Box Styles */
 
@@ -33,7 +32,7 @@ nav, nav.horizontal, nav.vertical, body > header > h1, section#left, footer {
 
 /* Header Styles */
 
-body > header > img {
+img#logo {
    display: block;
    width: 100%;
 }
@@ -65,8 +64,7 @@ aside img {
 
 p {
    font-size: 12pt;
-   margin-top: 0.1in;
-   margin-bottom: 0.1in;
+   margin: 0.1in 0in;
 }
 
 /* Hypertext Styles */
